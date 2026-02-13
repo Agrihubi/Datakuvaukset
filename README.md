@@ -8,12 +8,8 @@
 # Datan kuvaamisen standardit
 -- Inspire: https://github.com/INSPIRE-MIF/
 -- AgGateway - Adapt https://www.aggateway.org/GetConnected/ADAPT(inter-operability).aspx ja https://github.com/ADAPT/ADAPT
--- 
--- 
--- 
--- 
+--
 
 # Skeemojen hallinta
 --
---
---
+

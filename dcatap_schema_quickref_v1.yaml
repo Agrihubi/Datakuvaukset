@@ -1,4 +1,4 @@
-id: https://github.com/Agrihubi/Datakuvaukset/dcatap_schema_quickref_v1
+id: https://github.com/Agrihubi/Datakuvaukset/blob/main/dcatap_schema_quickref_v1.yaml
 name: dcatap_schema_quickref_v1
 description: >
   LinkML schema for DCAT-AP 3.0.1 Dataset properties (Quick Reference list).

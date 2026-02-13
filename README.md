@@ -1,6 +1,7 @@
 
 
 
+
 # Metatietojen kuvaamisen standardit
 -- DCAT-AP 3 standardi on valittu data-avaruuden datakatalogien metatietostandardiksi, jolla voidaan kuvata datasetin metatiedot
 -- 
@@ -12,4 +13,5 @@
 
 # Skeemojen hallinta
 --
+
 

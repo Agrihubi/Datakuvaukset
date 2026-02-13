@@ -1,0 +1,209 @@
+id: https://github.com/Agrihubi/Datakuvaukset/dcatap_schema_quickref_v1
+name: dcatap_schema_quickref_v1
+description: >
+  LinkML schema for DCAT-AP 3.0.1 Dataset properties (Quick Reference list).
+  This schema intentionally includes only the Dataset-level properties listed in the
+  DCAT-AP 3.0.1 Quick Reference, and does not model Distribution sub-properties.
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  dcat: http://www.w3.org/ns/dcat#
+  dcatap: http://data.europa.eu/r5r/
+  dct: http://purl.org/dc/terms/
+  adms: http://www.w3.org/ns/adms#
+  foaf: http://xmlns.com/foaf/0.1/
+  prov: http://www.w3.org/ns/prov#
+  xsd: http://www.w3.org/2001/XMLSchema#
+
+default_prefix: dcat
+default_range: string
+
+imports:
+  - linkml:types
+
+classes:
+  Dataset:
+    description: DCAT-AP Dataset (Quick Reference properties only).
+    slots:
+      - title
+      - description
+      - contact_point
+      - dataset_distribution
+      - geographical_coverage
+      - keyword
+      - publisher
+      - temporal_coverage
+      - theme
+      - access_rights
+      - applicable_legislation
+      - conforms_to
+      - creator
+      - documentation
+      - frequency
+      - has_version
+      - identifier
+      - in_series
+      - is_referenced_by
+      - landing_page
+      - language
+      - modification_date
+      - other_identifier
+      - provenance
+      - qualified_attribution
+      - qualified_relation
+      - related_resource
+      - release_date
+      - sample
+      - source
+      - spatial_resolution
+      - temporal_resolution
+      - type
+      - version
+      - version_notes
+      - was_generated_by
+
+slots:
+  # Mandatory
+  title:
+    slot_uri: dct:title
+    required: true
+    description: Dataset title.
+  description:
+    slot_uri: dct:description
+    required: true
+    description: Dataset description.
+
+  # Recommended
+  contact_point:
+    slot_uri: dcat:contactPoint
+    description: Contact information for the Dataset.
+  dataset_distribution:
+    slot_uri: dcat:distribution
+    multivalued: true
+    description: >
+      Distributions of the Dataset. In this schema, each item is represented as a string
+      (e.g., a URL or short description). Distribution sub-properties are out of scope.
+  geographical_coverage:
+    slot_uri: dct:spatial
+    multivalued: true
+    description: Spatial/geographical coverage.
+  keyword:
+    slot_uri: dcat:keyword
+    multivalued: true
+    description: Keywords describing the Dataset.
+  publisher:
+    slot_uri: dct:publisher
+    description: Publisher of the Dataset.
+  temporal_coverage:
+    slot_uri: dct:temporal
+    multivalued: true
+    description: Temporal coverage.
+  theme:
+    slot_uri: dcat:theme
+    multivalued: true
+    description: Themes/categories.
+
+  # Optional
+  access_rights:
+    slot_uri: dct:accessRights
+    description: Access rights.
+  applicable_legislation:
+    slot_uri: dcatap:applicableLegislation
+    multivalued: true
+    description: Applicable legislation.
+  conforms_to:
+    slot_uri: dct:conformsTo
+    multivalued: true
+    description: Conformance to a standard.
+  creator:
+    slot_uri: dct:creator
+    multivalued: true
+    description: Creator(s) of the Dataset.
+  documentation:
+    slot_uri: foaf:page
+    multivalued: true
+    description: Documentation page(s).
+  frequency:
+    slot_uri: dct:accrualPeriodicity
+    description: Update frequency.
+  has_version:
+    slot_uri: dcat:hasVersion
+    multivalued: true
+    description: Links to versions of the Dataset.
+  identifier:
+    slot_uri: dct:identifier
+    multivalued: true
+    description: Identifier(s).
+  in_series:
+    slot_uri: dcat:inSeries
+    multivalued: true
+    description: Series to which the Dataset belongs.
+  is_referenced_by:
+    slot_uri: dct:isReferencedBy
+    multivalued: true
+    description: Resources that reference the Dataset.
+  landing_page:
+    slot_uri: dcat:landingPage
+    multivalued: true
+    description: Landing page(s).
+  language:
+    slot_uri: dct:language
+    multivalued: true
+    description: Language(s).
+  modification_date:
+    slot_uri: dct:modified
+    description: Modification date.
+  other_identifier:
+    slot_uri: adms:identifier
+    multivalued: true
+    description: Additional identifier(s) (ADMS).
+  provenance:
+    slot_uri: dct:provenance
+    multivalued: true
+    description: Provenance statement(s).
+  qualified_attribution:
+    slot_uri: prov:qualifiedAttribution
+    multivalued: true
+    description: Qualified attribution(s).
+  qualified_relation:
+    slot_uri: dcat:qualifiedRelation
+    multivalued: true
+    description: Qualified relation(s).
+  related_resource:
+    slot_uri: dct:relation
+    multivalued: true
+    description: Related resource(s).
+  release_date:
+    slot_uri: dct:issued
+    description: Release/issuance date.
+  sample:
+    slot_uri: adms:sample
+    multivalued: true
+    description: Sample(s).
+  source:
+    slot_uri: dct:source
+    multivalued: true
+    description: Source resource(s).
+  spatial_resolution:
+    slot_uri: dcat:spatialResolutionInMeters
+    multivalued: true
+    description: Spatial resolution in meters.
+  temporal_resolution:
+    slot_uri: dcat:temporalResolution
+    multivalued: true
+    description: Temporal resolution.
+  type:
+    slot_uri: dct:type
+    multivalued: true
+    description: Type(s).
+  version:
+    slot_uri: dcat:version
+    description: Version identifier.
+  version_notes:
+    slot_uri: adms:versionNotes
+    multivalued: true
+    description: Notes on the version.
+  was_generated_by:
+    slot_uri: prov:wasGeneratedBy
+    multivalued: true
+    description: Activity(ies) that generated the Dataset.

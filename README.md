@@ -1,4 +1,10 @@
-Maatalouden datakuvausten tavoitteena on edistää maataloudessa syntyvän datan yhteentoimivuutta, löydettävyyttä ja monikäyttöisyyttä. Sivustolle kootaan tietoa kansainvälisistä standardeista, määrityksistä, sanastoista ja menetelmistä, joita voidaan hyödyntää maatalouden datatuotteiden muodostamisessa.
+Maatalouden datakuvausten tavoitteena on edistää maataloudessa syntyvän datan yhteentoimivuutta, löydettävyyttä ja monikäyttöisyyttä sekä luoda edellytyksiä uusien datapalvelujen ja data-avaruuksien kehittymiselle.
+
+Tälle sivustolle on koottu tietoa kansainvälisistä standardeista, määrityksistä, sanastoista ja teknologioista, joita voidaan hyödyntää maatalouden datan kuvaamisessa. Lisäksi sivusto tarjoaa käytännön ohjeistusta yhteentoimivien ja semanttisesti kuvattujen datatuotteiden muodostamiseen.
+
+Seuraavana kehitysvaiheena tavoitteena on yhdessä maatalousalan yritysten ja muiden toimijoiden kanssa määritellä, kehittää ja julkaista yhteisiä, koneellisesti luettavia skeemoja tässä repositoriossa. Yhteisten skeemojen avulla voidaan vähentää päällekkäistä kehitystyötä, madaltaa datatuotteiden muodostamisen kynnystä ja nopeuttaa niiden käyttöönottoa osana maatalouden dataekosysteemejä.
+
+Pitkän aikavälin tavoitteena on, että repositorio toimii avoimena ja jatkuvasti täydentyvänä maatalouden datakuvausten ja skeemojen julkaisupaikkana, jonka sisältöä alan toimijat kehittävät yhteistyössä.
 
 Sivusto on kehitetty osana OurData-hanketta.
 
